@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Последние двое</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div class="bar"><span>Здоровье</span><i id="hp"></i></div>
+  <div class="bar"><span>Сытость</span><i id="food"></i></div>
+  <div class="bar"><span>Силы</span><i id="st"></i></div>
+  <div class="bar"><span>Марк ♥</span><i id="mbar"></i></div>
+  <div id="mstat"></div>
+  <div id="bag"></div>
+</div>
+
+<div id="dot"></div>
+<div id="hint"></div>
+<div id="msg"></div>
+<div id="hurt"></div>
+<div id="talk" hidden><b>Марк</b><span id="mood"></span><p id="line"></p><div id="answers"></div></div>
+<div id="map" hidden><div><canvas id="mapc" width="1000" height="1380"></canvas><p>M — убрать карту</p></div></div>
+<div id="start">
+  <h1>ПОСЛЕДНИЕ ДВОЕ</h1>
+  <p>Большой пустой город зарастает травой. Кроме тебя и Марка, кажется, никого не осталось.</p>
+  <p class="keys">WASD — идти · мышь — смотреть · Shift — бежать · F — фонарик<br>E — действие и разговор · Q — поесть · клик — удар · R — сменить оружие · V — вид от 3-го лица · M — карта</p>
+  <button id="play">Играть</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
